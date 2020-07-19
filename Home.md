@@ -26,7 +26,11 @@ Welcome to SprutCMS installation! We're glad you chose to install SprutCMS, a cu
 # Examples
 
 [https://ebonyreads.com/](https://ebonyreads.com/)
+
 [https://timeat.com.ua/](https://timeat.com.ua/)
+
 [https://pinshop.com.ua/](https://pinshop.com.ua/)
+
 [https://imperiabelya.com/](https://imperiabelya.com/)
+
 [https://bestcooking4you.com/](https://bestcooking4you.com/)
